@@ -26,7 +26,15 @@
         <form id="signup-form">
           <div class="form-group">
             <label for="email">Student Email:</label>
-            <input type="email" id="email" required placeholder="your-email@mergington.edu" />
+            <input
+              type="email"
+              id="email"
+              required
+              pattern="[^@\s]+@mergington\.edu"
+              title="Use your Mergington student email ending in @mergington.edu"
+              placeholder="your-email@mergington.edu"
+            />
+            <small class="form-hint">Only Mergington student email addresses are accepted.</small>
           </div>
           <div class="form-group">
             <label for="activity">Select Activity:</label>
